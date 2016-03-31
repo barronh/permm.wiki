@@ -40,5 +40,6 @@ First, you need to [get PERMM installed](InstallPERMM.md).  To get a feel for th
 
 Enjoy!<br />
 [The Development Team](Development.md)
+![PERMM](https://github.com/barronh/permm/raw/master/figs/permm.png)
 
 p.s. Our logo is a networkx diagram of an atmospheric oxidation reaction mechanism.
