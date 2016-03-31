@@ -27,6 +27,6 @@ species_group_list:
 ```
 
 more information on each list are available on subpages:
- - [species_list](SyntaxSpeciesList.md)
- - [reaction_list](SyntaxReactionList.md)
- - [species_group_list](SyntaxSpeciesGroupList.md)
+ - [species_list](SyntaxSpeciesList)
+ - [reaction_list](SyntaxReactionList)
+ - [species_group_list](SyntaxSpeciesGroupList)

@@ -34,12 +34,12 @@ PERMM can be used with scripts, interactively, or as a graphical user interface.
 $ python -m permm --help
 ```
 
-PERMM provides many commonly used atmospheric reaction mechanisms as implemented by their host models, but you can also define your own.  First, check to see whether it already exists.  We already have CBIV for CAMx, CB05 for CMAQ and CAMx, SAPRC99 for CMAQ, SAPRC07 for CMAQ, and GEOS-Chem v08-01-01.  Run PERMM with the help option to see a list of supported mechanisms.  If we don't have your chemical mechanism, you can [define your own](MechanismSyntax.md).
+PERMM provides many commonly used atmospheric reaction mechanisms as implemented by their host models, but you can also define your own.  First, check to see whether it already exists.  We already have CBIV for CAMx, CB05 for CMAQ and CAMx, SAPRC99 for CMAQ, SAPRC07 for CMAQ, and GEOS-Chem v08-01-01.  Run PERMM with the help option to see a list of supported mechanisms.  If we don't have your chemical mechanism, you can [define your own](MechanismSyntax).
 
-First, you need to [get PERMM installed](InstallPERMM.md).  To get a feel for the basic functionality, use the gui.  To learn more about using PERMM with rate data, see our [tutorial](Tutorial.md).
+First, you need to [get PERMM installed](InstallPERMM).  To get a feel for the basic functionality, use the gui.  To learn more about using PERMM with rate data, see our [tutorial](Tutorial).
 
 Enjoy!<br />
-[The Development Team](Development.md)
+[The Development Team](Development)
 ![PERMM](https://github.com/barronh/permm/raw/master/figs/permm.png)
 
 p.s. Our logo is a networkx diagram of an atmospheric oxidation reaction mechanism.
