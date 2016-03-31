@@ -1,6 +1,6 @@
 # Welcome to PERMM #
 
-PERMM is a Python-based Environment for Reaction Mechanisms/Mathematics.  Simply put, PERMM helps you detangle the complex relationships in reaction mechanisms.  Reaction mechanisms, as shown in our logo, often have complex and recursive relationships that when combined with 4-dimensional rate data... can get frizzy. PERMM starts with a reaction mechanism, applies [n-dimensional rate data](ProcessAnalysisData.md), and then provides an interface for chemical analysis.
+PERMM is a Python-based Environment for Reaction Mechanisms/Mathematics.  Simply put, PERMM helps you detangle the complex relationships in reaction mechanisms.  Reaction mechanisms, as shown in our logo, often have complex and recursive relationships that when combined with 4-dimensional rate data... can get frizzy. PERMM starts with a reaction mechanism, applies [n-dimensional rate data](ProcessAnalysisData), and then provides an interface for chemical analysis.
 
 PERMM lets you:
   * define chemical species families
